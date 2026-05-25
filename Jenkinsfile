@@ -11,13 +11,13 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
+/*        stage('Checkout') {
             steps {
                 script {
                     git 'https://github.com/apoorvabh98/lambda-cicd-pipeline.git'
                 }
-            }
-        }
+            } 
+        }	*/
 
         stage('Create a ECR repository & Authentication of Docker client') {
             steps {
