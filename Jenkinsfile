@@ -3,18 +3,18 @@ pipeline {
 
     environment {
         AWS_REGION = 'ap-south-1'
-        AWS_ACCOUNT_ID = '054774128594'
+        AWS_ACCOUNT_ID = '137583030580'
         ECR_REPO_NAME = 'go-digi-task2'
         IMAGE_NAME = 'helloworld-lambda'
         LAMBDA_FUNCTION_NAME = 'ecr-trigger'
-        IAM_ROLE_ARN = 'arn:aws:iam::054774128594:role/go-digi-task'
+        IAM_ROLE_ARN = 'arn:aws:iam::137583030580:role/lambda-execution-role'
     }
 
     stages {
         stage('Checkout') {
             steps {
                 script {
-                    git 'https://github.com/harshartz/task.git'
+                    git 'https://github.com/apoorvabh98/lambda-cicd-pipeline.git'
                 }
             }
         }
